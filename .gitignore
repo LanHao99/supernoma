@@ -1,0 +1,22 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# 排除AI工作区保存
+.workbuddy/
+.opencode/
+.vscode/
+.deepseek/
+.codewhale/
+.learnings/
+
+# 排除隐私代码
+.env
+api.cfg
+.fsrs/
+
+# 排除临时文件
+.temp/
+*.tmp
+*.log
+*.bak
